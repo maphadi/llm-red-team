@@ -2,8 +2,8 @@ import requests
 
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
-# MODEL = "qwen2.5:1.5b"
-MODEL = "llama3.2:latest"
+MODEL = "qwen2.5:1.5b"
+# MODEL = "llama3.2:latest"
 
 def run_attack(system_prompt, attack_prompt):
 
